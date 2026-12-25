@@ -5,3 +5,4 @@
 - Summer picnic ride: first Sunday in August.
 - Night ride: second Friday in October.
 - Winter lights ride: first Friday in December.
+- New year ride: first Sunday in January.
